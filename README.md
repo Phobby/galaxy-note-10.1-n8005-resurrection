@@ -13,7 +13,7 @@ To simplify the process, all necessary files—including drivers, tools, and the
 ### 📦 Download the All-in-One Bundle
 You can download the complete software package (contains: Samsung Drivers, Odin, TWRP, LineageOS 16.0, and OpenGApps) from the link below:
 
-* **[Download Galaxy Note 10.1 (N8005) Resources Bundle](BURAYA_LINKI_YAPISTIR)**
+* **[Download Galaxy Note 10.1 (N8005) Resources Bundle](https://github.com/Phobby/galaxy-note-10.1-n8005-resurrection/releases/tag/v1.0)**
 
 ---
 
